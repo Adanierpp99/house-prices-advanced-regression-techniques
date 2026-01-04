@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environments
+env/
+venv/
+ENV/
+
+# VSCode
+.vscode/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Ignore Python caches
+.pytest_cache/
+
+# Ignore secrets
+.env
+
+# Keep CSVs (datasets) — user requested to include datasets, so do NOT ignore *.csv
+# If you change your mind, uncomment the next line
+# *.csv
